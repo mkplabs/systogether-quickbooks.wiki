@@ -114,3 +114,11 @@ Map<String,Object> qbRecord = new Map<String,Object>{'Id'=>'1','DisplayName'=>'M
 ST4QB.Obj obj = new ST4QB.Obj('Customer',qbRecord);
 obj.save(true)
 ````
+
+### del
+````
+\\Create a new record in Quickbooks
+Map<String,Object> qbRecord = new Map<String,Object>{'Id'=>'1'};
+ST4QB.Obj obj = new ST4QB.Obj('Customer',qbRecord);
+obj.del()
+````
