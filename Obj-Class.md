@@ -28,6 +28,7 @@ Obj Properties can only be accessed via the **get** and **set** methods
 * [retrieve()](#retrieve)
 * [save()](#save)
 * [save(Boolean sparse)](#save)
+* [del()](#del)
 
 ### get
 ````
