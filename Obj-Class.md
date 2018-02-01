@@ -1,7 +1,7 @@
-Obj is an Apex Wrapper
+Obj is an Apex Wrapper that provides methods to interact with Quickbooks
 
 # Constructors
-The following are constructors for EmailFileAttachment.
+The following are constructors for Obj.
 * ST4QB.Obj( sObject sfRecord )
 
 Creates a new instance of the Obj class setting the sfRecord to the supplied sObject.
@@ -14,7 +14,7 @@ Creates a new instance of the Obj class setting the qbObject to the supplied Str
 # Properties
 
 Obj Properties can only be accessed via the **get** and **set** methods
-* String qbObject
+* String qbResourceName
 * Map<String,Object> qbRecord
 * List<Map<String,Object>> mappings
 * sObject sfRecord
@@ -31,8 +31,8 @@ Obj Properties can only be accessed via the **get** and **set** methods
 
 ### get
 ````
-\\Get the current value of the qbObject property
-String qbObject = (String)obj.get('qbObject');
+\\Get the current value of the qbResourceName property
+String qbResourceName = (String)obj.get('qbResourceName');
 
 \\Get the current value of the mappings property
 List<Map<String,Object>> mappings = (List<Map<String,Object>>)obj.get('mappings');
@@ -43,14 +43,14 @@ Map<String,Object> qbRecord = (Map<String,Object>)obj.get('qbRecord');
 \\Get the current value of the sfRecord property
 sObject sfRecord = (sObject)obj.get('sfRecord');
 
-\\Get the current value of one of the qbObject property attributes
+\\Get the current value of one of the qbRecord property attributes
 String quickbooksId = (String)obj.get('Id');
 ````
 
 ### set
 ````
-\\Set the current value of the qbObject property
-obj.set('qbObject','Invoice');
+\\Set the current value of the qbResourceName property
+obj.set('qbResourceName','Invoice');
 
 \\Set the current value of the qbRecord property
 obj.set('qbRecord',new Map<String,Object>());
@@ -61,10 +61,10 @@ obj.set('mappings',new List<Map<String,Object>>());
 \\Set the current value of the sfRecord property
 obj.set('sfRecord',new Account());
 
-\\Set the current value of one of the qbObject property attributes
+\\Set the current value of one of the qbRecord property attributes
 obj.set('Id','1');
 
-\\Set multiple attributes on the qbObject property 
+\\Set multiple attributes on the qbRecord property 
 obj.set(new Map<String,Object>{'Id'=>'1','Name'=>'Customer'});
 ````
 
@@ -85,7 +85,10 @@ Account acc = (Account)obj.toSObject();
 system.assert( acc.Quickbooks_Id__c == qbRecord.get('Id') );
 ````
 
-### retrieve
+### read
+
+Reads the record in Quickbooks and populates the qbRecord on the Obj
+
 ````
 Map<String,Object> qbRecord = new Map<String,Object>();
 qbRecord.put('Id','1');
@@ -94,7 +97,7 @@ obj.retrieve();
 system.assert( obj.get('CompanyName') != null );
 ````
 
-### save
+### write
 ````
 \\Create a new record in Quickbooks
 Map<String,Object> qbRecord = new Map<String,Object>{'DisplayName'=>'MK Partners'};
