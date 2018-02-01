@@ -14,10 +14,10 @@ Creates a new instance of the Obj class setting the qbObject to the supplied Str
 # Properties
 
 Obj Properties can only be accessed via the **get** and **set** methods
-* [String qbResourceName](#qbResourceName)
-* Map<String,Object> qbRecord
-* List<Map<String,Object>> mappings
-* sObject sfRecord
+* [String qbResourceName](#qbresourcename)
+* [Map<String,Object> qbRecord](#qbrecord)
+* [List<Map<String,Object>> mappings](#mappings)
+* [sObject sfRecord](#sfrecord)
 
 ### qbResourceName
 The name of the Quickbooks Resource this Obj corresponds to.  Values can be found at: [https://developer.intuit.com/docs/api/accounting](https://developer.intuit.com/docs/api/accounting)
