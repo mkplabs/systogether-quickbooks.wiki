@@ -4,6 +4,6 @@ Welcome to the systogether-quickbooks wiki!
 
 SysTogether is an AppExchange application that synchronizes Salesforce with GitHub
 
-Obj Class
+[Obj Class](/Obj-Class)
 
-API Class
+[API Class](/API-Class)
