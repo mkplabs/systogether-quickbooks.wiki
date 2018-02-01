@@ -6,10 +6,10 @@ The following are constructors for EmailFileAttachment.
 
 Creates a new instance of the Obj class setting the sfRecord to the supplied sObject.
 
-
 * ST4QB.Obj( String qbObject, Map<String,Object> qbRecord )
 
 Creates a new instance of the Obj class setting the qbObject to the supplied String and the qbRecord to the supplied Map.
+
 
 # Properties
 
