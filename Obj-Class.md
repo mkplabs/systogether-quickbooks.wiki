@@ -14,10 +14,30 @@ Creates a new instance of the Obj class setting the qbObject to the supplied Str
 # Properties
 
 Obj Properties can only be accessed via the **get** and **set** methods
-* String qbResourceName
+* [String qbResourceName](#qbResourceName)
 * Map<String,Object> qbRecord
 * List<Map<String,Object>> mappings
 * sObject sfRecord
+
+### qbResourceName
+The name of the Quickbooks Resource this Obj corresponds to.  Values can be found at: [https://developer.intuit.com/docs/api/accounting](https://developer.intuit.com/docs/api/accounting)
+
+### qbRecord
+A Map representation of the Quickbooks record's JSON structure.
+
+### mappings
+A List containing the mapping of Quickbooks schema to Salesforce schema.  If not provided, Custom Metadata will automatically be used.  If you are going to provide you own mappings in Apex, each entry should use the following design:
+````
+Map<String,Object> mapping = new Map<String,Object>();
+mapping.put('Salesforce_Object__c','Account');
+mapping.put('Salesforce_Field__c','Quickbooks_Id__c');
+mapping.put('Quickbooks_Object__c','Customer');
+mapping.put('Quickbooks_Field__c','Id');
+````
+
+### sfRecord
+A Salesforce sObject
+
 
 # Methods
 * [get(String attribute)](#get) 
