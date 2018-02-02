@@ -4,7 +4,7 @@
 * [API](https://github.com/mkplabs/systogether-quickbooks/wiki/API-Class)
 * [Obj](https://github.com/mkplabs/systogether-quickbooks/wiki/Obj-Class)
 
-## [Examples](https://github.com/mkplabs/systogether-quickbooks/wiki/Examples)
-
-## [Post Install](https://github.com/mkplabs/systogether-quickbooks/wiki/Post-Install-Instructions)
-## [Release Notes](https://github.com/mkplabs/systogether-quickbooks/wiki/Release-Notes)
+## Documentation
+* [Examples](https://github.com/mkplabs/systogether-quickbooks/wiki/Examples)
+* [Post Install](https://github.com/mkplabs/systogether-quickbooks/wiki/Post-Install-Instructions)
+* [Release Notes](https://github.com/mkplabs/systogether-quickbooks/wiki/Release-Notes)
