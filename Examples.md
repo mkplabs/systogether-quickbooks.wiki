@@ -40,7 +40,7 @@ for ( ST4QB.Obj o : qbCustomers ){
 database.upsert( accounts, Account.Quickbooks_Id__c );
 ````
 
-### Quickbooks Invoices to Salesforce Invoice__c
+### Quickbooks Invoices and Lines to Salesforce Invoice__c and Invoice_Line__c
 ````
 List<ST4QB.Obj> qbInvoices  = ST4QB.API.query('SELECT * FROM Invoice');
 List<Invoice__c> invoices = new List<Invoice__c>();
@@ -49,11 +49,11 @@ for ( ST4QB.Obj o : qbInvoices ){
     Invoice__c inv = (Invoice__c)o.tosObject();
     invoices.add( inv );
     Map<String,Object> qbRecord = (Map<String,Object>)o.get('qbRecord');
-    List<Object> qbLines = qbRecord.get('Line');
+    List<Object> qbLines = (List<Object>)qbRecord.get('Line');
     for ( Object l : qbLines ){
         Map<String,Object> line = (Map<String,Object>)l;
-        ST4QB.Obj lineObj = new ST4QB.Obj(line);
-        invoiceLines.add( lineObj.toSObject() );
+        ST4QB.Obj lineObj = new ST4QB.Obj('InvoiceLine',line);
+        invoiceLines.add( (Invoice_Line__c)lineObj.toSObject() );
     }
 }
 database.upsert( invoices, Invoice__c.Quickbooks_Id__c );
