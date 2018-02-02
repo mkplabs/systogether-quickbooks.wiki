@@ -35,9 +35,9 @@ List<ST4QB.Obj> qbCustomers  = ST4QB.API.query('SELECT * FROM Customer');
 List<Account> accounts = new List<Account>();
 for ( ST4QB.Obj o : qbCustomers ){
     Account acc = (Account)o.tosObject();
-    products.add( acc );
+    accounts.add( acc );
 }
-database.upsert( products, Account.Quickbooks_Id__c );
+database.upsert( accounts, Account.Quickbooks_Id__c );
 ````
 
 ### Quickbooks Invoices to Salesforce Invoice__c
