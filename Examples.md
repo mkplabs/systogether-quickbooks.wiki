@@ -3,7 +3,7 @@ The following examples are provided to demonstrate some of the easy to use featu
 * [Quickbooks Items to Salesforce Products](#quickbooks-items-to-salesforce-products)
 * [Quickbooks Items to Salesforce PricebookEntries](#quickbooks-items-to-salesforce-pricebookentries)
 * [Quickbooks Customers to Salesforce Accounts](#quickbooks-customers-to-salesforce-accounts)
-* [Quickbooks Invoices and Lines to Salesforce Invoice__c and Invoice_Line__c](#quickbooks-invoices-and-lines-to salesforce-invoice__c-and-invoice_line__c)
+* [Quickbooks Invoices and Lines to Salesforce Invoice__c and Invoice_Line__c](#quickbooks-invoices-and-lines-to-salesforce-invoice__c-and-invoice_line__c)
 
 
 ### Migrate Quickbooks Items to Salesforce Products
