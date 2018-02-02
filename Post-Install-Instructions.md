@@ -1,6 +1,6 @@
 #Post Install Instructions
 
-1. Create a new field on the PricebookEntry Object as follows:
++ Create a new field on the PricebookEntry Object as follows:
 ````
 Field Type: Text
 Length: 255
@@ -10,10 +10,10 @@ Unique: Checked, Case Sensitive
 External ID: Checked
 ````
 
-2. Authenticate with Quickbooks as follows:
-a. Click Setup | Security | Named Credentials
-b. Edit the SysTogether (Quickbooks) named Credential
-c. Ensure the "Start Authentication Flow on Save" checkbox is checked and click Save
-d. You will be prompted to login to Quickbooks
-e. After logging in, SysTogether is now able to access Quickbooks on your behalf.
++ Authenticate with Quickbooks as follows:
+  1. Click Setup | Security | Named Credentials
+  2. Edit the SysTogether (Quickbooks) named Credential
+  3. Ensure the "Start Authentication Flow on Save" checkbox is checked and click Save
+  4. You will be prompted to login to Quickbooks
+  5. After logging in, SysTogether is now able to access Quickbooks on your behalf.
 
