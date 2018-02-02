@@ -53,7 +53,10 @@ for ( ST4QB.Obj o : qbInvoices ){
     for ( Object l : qbLines ){
         Map<String,Object> line = (Map<String,Object>)l;
         ST4QB.Obj lineObj = new ST4QB.Obj('InvoiceLine',line);
-        invoiceLines.add( (Invoice_Line__c)lineObj.toSObject() );
+        Invoice_Line__c il = (Invoice_Line__c)lineObj.toSObject();
+        il.Invoice__r = inv;
+        il.Quickbooks_Id__c = inv.Quickbooks_Id__c+'|'+lineObj.get('Id');
+        invoiceLines.add( il );
     }
 }
 database.upsert( invoices, Invoice__c.Quickbooks_Id__c );
