@@ -45,9 +45,9 @@ A Salesforce sObject
 * [set(Map<String,Object> attributes)](#set) 
 * [fromSObject()](#fromsobject) 
 * [toSObject()](#tosobject)
-* [retrieve()](#retrieve)
-* [save()](#save)
-* [save(Boolean sparse)](#save)
+* [read()](#retrieve)
+* [write()](#write)
+* [write(Boolean sparse)](#write)
 * [del()](#del)
 
 ### get
@@ -114,7 +114,7 @@ Reads the record in Quickbooks and populates the qbRecord on the Obj
 Map<String,Object> qbRecord = new Map<String,Object>();
 qbRecord.put('Id','1');
 ST4QB.Obj obj = new ST4QB.Obj('Customer',qbRecord);
-obj.retrieve();
+obj.read();
 system.assert( obj.get('CompanyName') != null );
 ````
 
@@ -123,17 +123,17 @@ system.assert( obj.get('CompanyName') != null );
 \\Create a new record in Quickbooks
 Map<String,Object> qbRecord = new Map<String,Object>{'DisplayName'=>'MK Partners'};
 ST4QB.Obj obj = new ST4QB.Obj('Customer',qbRecord);
-obj.save()
+obj.write()
 
 \\Overwrite all values on an existing record in Quickbooks
 Map<String,Object> qbRecord = new Map<String,Object>{'Id'=>'1','DisplayName'=>'MK Partners'};
 ST4QB.Obj obj = new ST4QB.Obj('Customer',qbRecord);
-obj.save()
+obj.write()
 
 \\Update provided values on an existing record in Quickbooks by setting the Sparse boolean to true
 Map<String,Object> qbRecord = new Map<String,Object>{'Id'=>'1','DisplayName'=>'MK Partners'};
 ST4QB.Obj obj = new ST4QB.Obj('Customer',qbRecord);
-obj.save(true)
+obj.write(true)
 ````
 
 ### del
