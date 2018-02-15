@@ -1,3 +1,6 @@
+**v1.4 2018-02-14**
+* Added missing Mappings to Custom Metadata
+
 **v1.3 2018-02-02**
 * Fixed obj.write() to pass multiple attributes on a single child object
 * Fixed obj(sObject) to read Invoice_Line__c child records
