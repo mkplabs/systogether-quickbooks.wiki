@@ -2,11 +2,11 @@ Obj is an Apex Wrapper that provides methods to interact with Quickbooks
 
 # Constructors
 The following are constructors for Obj.
-* ST4QB.Obj( sObject sfRecord )
+* STQB.Obj( sObject sfRecord )
 
 Creates a new instance of the Obj class setting the sfRecord to the supplied sObject.
 
-* ST4QB.Obj( String qbObject, Map<String,Object> qbRecord )
+* STQB.Obj( String qbObject, Map<String,Object> qbRecord )
 
 Creates a new instance of the Obj class setting the qbObject to the supplied String and the qbRecord to the supplied Map.
 
@@ -93,7 +93,7 @@ obj.set(new Map<String,Object>{'Id'=>'1','Name'=>'Customer'});
 ````
 \\Populate qbRecord based on an sObject
 Account acc = new Account(Name='Test',Quickbooks_Id__c='1');
-ST4QB.obj obj = new ST4QB.obj(acc);
+STQB.obj obj = new ST4QB.obj(acc);
 obj.fromSObject();
 system.assert( obj.get('Id') == acc.Quickbooks_Id__c );
 ````
@@ -101,7 +101,7 @@ system.assert( obj.get('Id') == acc.Quickbooks_Id__c );
 ### toSObject
 ````
 Map<String,Object> qbRecord = new Map<String,Object>{'Id'=>'1'};
-ST4QB.Obj obj = new ST4QB.Obj('Customer',qbRecord);
+STQB.Obj obj = new STQB.Obj('Customer',qbRecord);
 Account acc = (Account)obj.toSObject();
 system.assert( acc.Quickbooks_Id__c == qbRecord.get('Id') );
 ````
@@ -113,7 +113,7 @@ Reads the record in Quickbooks and populates the qbRecord on the Obj
 ````
 Map<String,Object> qbRecord = new Map<String,Object>();
 qbRecord.put('Id','1');
-ST4QB.Obj obj = new ST4QB.Obj('Customer',qbRecord);
+STQB.Obj obj = new STQB.Obj('Customer',qbRecord);
 obj.read();
 system.assert( obj.get('CompanyName') != null );
 ````
@@ -122,17 +122,17 @@ system.assert( obj.get('CompanyName') != null );
 ````
 \\Create a new record in Quickbooks
 Map<String,Object> qbRecord = new Map<String,Object>{'DisplayName'=>'MK Partners'};
-ST4QB.Obj obj = new ST4QB.Obj('Customer',qbRecord);
+STQB.Obj obj = new STQB.Obj('Customer',qbRecord);
 obj.write()
 
 \\Overwrite all values on an existing record in Quickbooks
 Map<String,Object> qbRecord = new Map<String,Object>{'Id'=>'1','DisplayName'=>'MK Partners'};
-ST4QB.Obj obj = new ST4QB.Obj('Customer',qbRecord);
+STQB.Obj obj = new STQB.Obj('Customer',qbRecord);
 obj.write()
 
 \\Update provided values on an existing record in Quickbooks by setting the Sparse boolean to true
 Map<String,Object> qbRecord = new Map<String,Object>{'Id'=>'1','DisplayName'=>'MK Partners'};
-ST4QB.Obj obj = new ST4QB.Obj('Customer',qbRecord);
+STQB.Obj obj = new STQB.Obj('Customer',qbRecord);
 obj.write(true)
 ````
 
@@ -140,6 +140,6 @@ obj.write(true)
 ````
 \\Create a new record in Quickbooks
 Map<String,Object> qbRecord = new Map<String,Object>{'Id'=>'1'};
-ST4QB.Obj obj = new ST4QB.Obj('Customer',qbRecord);
+STQB.Obj obj = new STQB.Obj('Customer',qbRecord);
 obj.del()
 ````
