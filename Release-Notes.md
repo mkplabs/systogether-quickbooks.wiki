@@ -1,3 +1,23 @@
+**v1.12 2018-02-28**
+* Added Invoice Address Mappings to Custom Metadata
+
+**v1.11 2018-02**
+* Added stqb__Invoice.Payment_Status__c formula field
+* Added stqb__Invoice.Amount_Received__c currency field
+* Added Trigger to calculate Amount Received on Invoices based on Payment Lines
+
+**v1.10 2018-02**
+
+**v1.9 2018-02**
+
+**v1.8 2018-02**
+
+**v1.7 2018-02**
+
+**v1.6 2018-02**
+
+**v1.5 2018-02**
+
 **v1.4 2018-02-14**
 * Added missing Mappings to Custom Metadata
 
