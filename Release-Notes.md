@@ -1,5 +1,15 @@
+**v1.13 2018-03-03**
+* Added Field: Payment_Line__c.Payment_Date__c
+* Fixed: Allows Salesforce_Field__c to be blank on Mappings
+* Fixed: Allow Payment_Line__c.Invoice__c to be null
+
 **v1.12 2018-02-28**
-* Added Invoice Address Mappings to Custom Metadata
+* Added Mapping: Invoice Billing Line1
+* Added Mapping: Invoice Billing Line2
+* Added Mapping: Invoice Billing Line3
+* Added Mapping: Invoice Billing Line4
+* Added Mapping: Invoice Billing Line5
+* Added Mapping: Invoice Billing City
 
 **v1.11 2018-02**
 * Added stqb__Invoice.Payment_Status__c formula field
