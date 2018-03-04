@@ -1,7 +1,9 @@
+**v1.14 2018-03-03**
+* Fixed: Allow Payment_Line__c.Invoice__c to be null on rollup
+
 **v1.13 2018-03-03**
 * Added Field: Payment_Line__c.Payment_Date__c
 * Fixed: Allows Salesforce_Field__c to be blank on Mappings
-* Fixed: Allow Payment_Line__c.Invoice__c to be null
 
 **v1.12 2018-02-28**
 * Added Mapping: Invoice Billing Line1
