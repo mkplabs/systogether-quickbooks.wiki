@@ -1,22 +1,28 @@
+**v1.15 2018-03-06**
+* Added: Functionality - Ability to populate Invoice Custom Fields
+* Added: Mapping Invoice.CustomField[1]
+* Added: Mapping Invoice.CustomField[2]
+* Added: Mapping Invoice.CustomField[3]
+
 **v1.14 2018-03-03**
 * Fixed: Allow Payment_Line__c.Invoice__c to be null on rollup
 
 **v1.13 2018-03-03**
-* Added Field: Payment_Line__c.Payment_Date__c
+* Added: Field Payment_Line__c.Payment_Date__c
 * Fixed: Allows Salesforce_Field__c to be blank on Mappings
 
 **v1.12 2018-02-28**
-* Added Mapping: Invoice Billing Line1
-* Added Mapping: Invoice Billing Line2
-* Added Mapping: Invoice Billing Line3
-* Added Mapping: Invoice Billing Line4
-* Added Mapping: Invoice Billing Line5
-* Added Mapping: Invoice Billing City
+* Added: Mapping Invoice Billing Line1
+* Added: Mapping Invoice Billing Line2
+* Added: Mapping Invoice Billing Line3
+* Added: Mapping Invoice Billing Line4
+* Added: Mapping Invoice Billing Line5
+* Added: Mapping Invoice Billing City
 
 **v1.11 2018-02**
-* Added stqb__Invoice.Payment_Status__c formula field
-* Added stqb__Invoice.Amount_Received__c currency field
-* Added Trigger to calculate Amount Received on Invoices based on Payment Lines
+* Added: Field stqb__Invoice.Payment_Status__c formula field
+* Added: Field stqb__Invoice.Amount_Received__c currency field
+* Added: Trigger to calculate Amount Received on Invoices based on Payment Lines
 
 **v1.10 2018-02**
 
