@@ -1,3 +1,7 @@
+**v1.16 2018-03-13**
+* Added: Functionality - Use of Quickbooks API minor versions in backend
+* Fixed: URL for Invoice Send
+
 **v1.15 2018-03-06**
 * Added: Functionality - Ability to populate Invoice Custom Fields
 * Added: Mapping Invoice.CustomField[1]
