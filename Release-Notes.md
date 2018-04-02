@@ -1,3 +1,9 @@
+**v1.17 2018-04-02**
+* Added: Connected App to facilitate inbound push from Quickbooks
+* Added: WebhookReceiver Apex Class to facilitate inbound push from Quickbooks
+* Added: Field Product2.Quickbooks_CreatedTime__c
+* Added: Field Product2.Quickbooks_LastUpdatedTime__c
+
 **v1.16 2018-03-13**
 * Added: Functionality - Use of Quickbooks API minor versions in backend
 * Fixed: URL for Invoice Send
