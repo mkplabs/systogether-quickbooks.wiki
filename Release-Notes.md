@@ -1,4 +1,11 @@
-**v1.17 2018-04-02**
+**v1.20 2018-04-04**
+* Fixed: Endpoint for Connected App Redirect
+* Fixed: Lightning Component menu Selection
+
+**v1.19 2018-04-04**
+* Fixed: Check for PricebookEntry Field
+
+**v1.18 2018-04-04**
 * Added: Tab SysTogether for Quickbooks Configuration
 * Added: LightningComponent SysTogether for Quickbooks Configuration
 * Added: LightningComponent SysTogether for Quickbooks
