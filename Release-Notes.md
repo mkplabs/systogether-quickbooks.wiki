@@ -1,4 +1,9 @@
 **v1.17 2018-04-02**
+* Added: Tab SysTogether for Quickbooks Configuration
+* Added: LightningComponent SysTogether for Quickbooks Configuration
+* Added: LightningComponent SysTogether for Quickbooks
+
+**v1.17 2018-04-02**
 * Added: Connected App to facilitate inbound push from Quickbooks
 * Added: WebhookReceiver Apex Class to facilitate inbound push from Quickbooks
 * Added: Field Product2.Quickbooks_CreatedTime__c
