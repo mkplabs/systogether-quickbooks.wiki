@@ -1,3 +1,6 @@
+**v1.21 2018-05-18**
+* Added: Built-in handling for "Job" Mappings
+
 **v1.20 2018-04-04**
 * Fixed: Endpoint for Connected App Redirect
 * Fixed: Lightning Component menu Selection
